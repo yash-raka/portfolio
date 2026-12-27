@@ -1,6 +1,4 @@
-# Yash Raka — Portfolio (v2)
-
-A modern, responsive developer portfolio built with **React 19**, **Vite 6**, **Tailwind CSS v4**, and **Lucide Icons**. Designed for clarity, recruiter readability, and clean architecture.
+# Yash Raka — Portfolio
 
 ## Project Structure
 
@@ -40,7 +38,3 @@ npm run build
 # Preview production build locally
 npm run preview
 ```
-
-## Customizing Content
-
-All profile details, education, experience, skills, projects, and certifications live in `src/data/portfolioData.js`. Update that file to add new projects, skills, or credentials without modifying component code.
