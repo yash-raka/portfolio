@@ -223,7 +223,7 @@ export const PORTFOLIO_DATA = {
       id: 'swiggy-devsecops',
       category: 'Cloud & DevOps',
       featured: true,
-      title: 'Swiggy Clone — End-to-End DevSecOps & GitOps Delivery Platform',
+      title: 'Automated Cloud Deployment Platform (Swiggy Clone)',
       subtitle: '7-Stage Jenkins CI · SonarQube & Trivy · ArgoCD GitOps · Prometheus & Grafana',
       description:
         'Wraps a 5-page React + Node.js/Express + MongoDB Atlas food-ordering application in a complete automated delivery workflow—connecting continuous integration, security scanning, automated Kubernetes rollouts, and live observability into one unified system.',
