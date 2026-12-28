@@ -322,29 +322,83 @@ export const PORTFOLIO_DATA = {
       category: 'Full-Stack',
       featured: true,
       title: 'GramConnect',
-      subtitle: 'Civic-Tech Governance & Accountability Platform',
+      subtitle: 'Cloud-Native MERN Civic Governance Platform',
       description:
-        'Designed a 3-tier civic governance platform with a MySQL database and REST API backend targeting AWS (S3 + CloudFront, EC2, RDS) for transparent citizen grievance tracking.',
-      architectureDetails:
-        'Supports geo-tagged multimedia and multilingual voice complaints, an interactive Leaflet heat map, an OTP-verified Satisfaction Lock to prevent premature ticket closure, and a 7-day automatic escalation SLA timer to State authorities.',
+        'Built an 11-route containerized MERN civic-tech platform for rural India backed by MongoDB Atlas, AWS (Bedrock AI, S3, SNS, ECR, EC2), Terraform IaC, Kubernetes (k3s), and GitHub Actions CI/CD.',
+      aboutProject:
+        'A full-stack MERN civic governance platform enabling transparent citizen grievance tracking across 11 routes—featuring AI complaint triage, multilingual voice notes, interactive Leaflet geo-maps, OTP-verified Satisfaction Lock resolution, and automated 7-day SLA escalation.',
+      architectureBreakdown: [
+        {
+          label: 'Containerized 11-Route MERN App',
+          detail:
+            'Built a React 18 / Vite / Tailwind CSS frontend (Nginx) and Node.js / Express REST API connected to MongoDB Atlas with JWT/bcrypt RBAC and multi-stage Docker builds (74.9MB frontend, 267MB backend).',
+        },
+        {
+          label: 'AWS Services & Zero-Cost Fallbacks',
+          detail:
+            'Integrated AWS Bedrock (Claude 3 Haiku) for complaint categorization & sentiment triage, S3 for multilingual .webm voice notes, and SNS for 6-digit Satisfaction Lock OTPs—with clean local fallbacks when ENABLE_AWS_*=false.',
+        },
+        {
+          label: 'Terraform IaC & Kubernetes (k3s)',
+          detail:
+            'Provisioned 23 AWS resources (VPC, multi-AZ subnets, EC2, ECR, S3 with CORS, and least-privilege IAM) using modular Terraform, and deployed pods with ConfigMaps, Secrets, Ingress routing, and CPU-based HPA autoscaling.',
+        },
+        {
+          label: 'CI/CD & Live Hosting',
+          detail:
+            'Automated verification and container rollouts via GitHub Actions, paired with live single-project hosting on Vercel.',
+        },
+      ],
+      engineeringHighlights: [
+        {
+          label: '23 AWS Resources (IaC)',
+          detail: 'Modular Terraform provisioning VPC, multi-AZ subnets, EC2, ECR, S3, and least-privilege IAM.',
+        },
+        {
+          label: '74.9MB / 267MB Images',
+          detail: 'Multi-stage Docker builds orchestrated on Kubernetes (k3s) with Ingress and HPA autoscaling.',
+        },
+        {
+          label: 'Bedrock AI + OTP Lock',
+          detail: 'Claude 3 Haiku triage, S3 voice notes, and SNS 6-digit OTP verification with local fallbacks.',
+        },
+      ],
       visuals: [
         {
-          title: 'GramConnect Citizen View',
+          title: 'Citizen Portal Dashboard',
           role: 'Citizen Portal',
           src: 'assets/projects/gramconnect-citizen-view.png',
           filename: 'gramconnect-citizen-view.png',
         },
         {
-          title: 'GramConnect Admin Dashboard',
+          title: 'Admin Executive Overview & Analytics',
           role: 'Admin Portal',
           src: 'assets/projects/gramconnect-admin-view.png',
           filename: 'gramconnect-admin-view.png',
         },
+        {
+          title: 'Village Transparency Feed & Map',
+          role: 'Geo-Spatial Feed',
+          src: 'assets/projects/gramconnect-community-map.png',
+          filename: 'gramconnect-community-map.png',
+        },
       ],
-      technologies: ['React.js', 'Node.js', 'REST API', 'MySQL', 'AWS', 'Leaflet Maps'],
-      highlights: ['OTP Satisfaction Lock', '7-Day Auto-Escalation SLA', 'Interactive Heat Map'],
-      codeUrl: 'https://tinyurl.com/gramconnect',
-      demoUrl: '',
+      technologies: [
+        'React.js',
+        'Node.js',
+        'Express.js',
+        'MongoDB Atlas',
+        'AWS (Bedrock, S3, SNS, ECR, EC2)',
+        'Terraform',
+        'Docker',
+        'Kubernetes (k3s)',
+        'GitHub Actions',
+        'Leaflet',
+        'Recharts',
+      ],
+      highlights: ['23 AWS Resources (Terraform)', 'k3s + HPA Autoscaling', 'Bedrock AI & OTP Lock'],
+      codeUrl: 'https://github.com/yash-raka/GramConnect',
+      demoUrl: 'https://vercel.com/yashraka/gramconnect',
     },
     {
       id: 'voice-billing',
