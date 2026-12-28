@@ -398,7 +398,7 @@ export const PORTFOLIO_DATA = {
       ],
       highlights: ['23 AWS Resources (Terraform)', 'k3s + HPA Autoscaling', 'Bedrock AI & OTP Lock'],
       codeUrl: 'https://github.com/yash-raka/GramConnect',
-      demoUrl: 'https://vercel.com/yashraka/gramconnect',
+      demoUrl: 'https://gramconnect-portal.vercel.app/',
     },
     {
       id: 'voice-billing',
