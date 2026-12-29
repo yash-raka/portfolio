@@ -382,19 +382,94 @@ export const PORTFOLIO_DATA = {
       demoUrl: 'https://gramconnect-portal.vercel.app/',
     },
     {
-      id: 'voice-billing',
+      id: 'vyapar-voice',
       category: 'AI & Security',
       featured: true,
-      title: 'AI-Powered Voice Billing System',
-      subtitle: 'Multilingual Wholesale Point-of-Sale Platform',
+      title: 'VyaparVoice',
+      subtitle: 'Cloud-Native B2B E-Commerce & Multilingual AI Voice Billing Platform',
       description:
-        'Full-stack wholesale billing app using the Web Speech API for hands-free ordering in Marathi, Hindi, and English with a custom Levenshtein fuzzy parser.',
-      architectureDetails:
-        'Handles Devanagari and Romanized item aliases with fuzzy matching, JWT role-based access (Admin/Billing), bulk CSV/JSON inventory import, PostgreSQL persistence, and thermal-print receipt generation deployed across Vercel, Render & Supabase.',
-      technologies: ['React.js', 'Node.js', 'Express.js', 'PostgreSQL', 'Web Speech API', 'JWT'],
-      highlights: ['Marathi, Hindi & English Voice', 'Fuzzy Levenshtein Parser', 'Live Cloud Deployment'],
-      codeUrl: 'https://tinyurl.com/voicebs',
-      demoUrl: '',
+        'Architected a unified 3-portal MERN platform (B2B Wholesale Storefront, Multilingual Voice POS, Admin Console) with real-time Socket.IO, multi-stage Docker + Kubernetes orchestration, 27-resource Terraform AWS IaC (VPC, S3, SQS+DLQ, SNS, IAM), and live Vercel hosting.',
+      aboutProject:
+        'An industrial B2B wholesale ordering and hands-free counter billing platform built for distributors and kirana stores—combining MOQ-enforced e-commerce, UPI payment verification, and continuous Marathi/Hindi/English voice dictation with Levenshtein fuzzy NLP and 42-column thermal receipt generation.',
+      architectureBreakdown: [
+        {
+          label: 'Unified 3-Portal MERN + Socket.IO',
+          detail:
+            'Built a React 19 / Vite / Tailwind CSS / Zustand frontend and Express 5 / Node.js 20 API backed by 6 Mongoose models on MongoDB Atlas, with JWT + httpOnly refresh rotation, RBAC guards, rate limiting, and live Socket.IO rooms.',
+        },
+        {
+          label: 'Multilingual Voice NLP Pipeline',
+          detail:
+            'Engineered a continuous Web Speech API parser (mr-IN, hi-IN, en-IN) handling Devanagari/Romanized numbers, wholesale unit conversions (bag, tin, dozen, kg), Levenshtein DP fuzzy matching, disambiguation UI, and 42-column thermal receipts.',
+        },
+        {
+          label: 'Terraform AWS IaC (27 Resources)',
+          detail:
+            'Provisioned a 2-AZ VPC (10.0.0.0/16), private S3 media bucket with public-access blocks, SQS event queue + Dead-Letter Queue (DLQ), SNS alerts topic, and ARN-scoped least-privilege IAM policies with reproducible apply/destroy workflows.',
+        },
+        {
+          label: 'Containers, Kubernetes & Vercel Hosting',
+          detail:
+            'Packaged with multi-stage non-root Alpine Docker builds (Nginx reverse proxy + Node 20 API), orchestrated on Kubernetes (Namespace, ConfigMap, Secrets, Services, /health probes, Ingress), and deployed live via Vercel multi-service routing with Cloudinary/Base64 fallbacks.',
+        },
+      ],
+      engineeringHighlights: [
+        {
+          label: '27 AWS Resources (IaC)',
+          detail: '2-AZ VPC, private S3, SQS + DLQ, SNS alerts, and least-privilege IAM provisioned via Terraform.',
+        },
+        {
+          label: 'K8s + Multi-Stage Docker',
+          detail: 'Non-root Alpine containers with Nginx WebSocket proxy, /health probes, and ConfigMap/Secret isolation.',
+        },
+        {
+          label: '3-Lang Voice NLP + Live',
+          detail: 'Marathi/Hindi/English Levenshtein fuzzy parser, 42-col thermal print, and live Vercel deployment.',
+        },
+      ],
+      visuals: [
+        {
+          title: 'Multilingual AI Voice Billing POS',
+          role: 'Voice POS',
+          src: 'assets/projects/vyaparvoice-voice-pos.png',
+          filename: 'vyaparvoice-voice-pos.png',
+        },
+        {
+          title: 'Unified Operations Dashboard',
+          role: 'Admin Console',
+          src: 'assets/projects/vyaparvoice-admin-dashboard.png',
+          filename: 'vyaparvoice-admin-dashboard.png',
+        },
+        {
+          title: 'AWS S3 Media Bucket (ap-south-1)',
+          role: 'Cloud Storage',
+          src: 'assets/projects/vyaparvoice-aws-s3.png',
+          filename: 'vyaparvoice-aws-s3.png',
+        },
+        {
+          title: 'AWS SQS Event Queue & DLQ',
+          role: 'Async Messaging',
+          src: 'assets/projects/vyaparvoice-aws-sqs.png',
+          filename: 'vyaparvoice-aws-sqs.png',
+        },
+      ],
+      technologies: [
+        'React 19',
+        'Node.js 20',
+        'Express 5',
+        'MongoDB Atlas',
+        'Socket.IO',
+        'AWS (VPC, S3, SQS, SNS, IAM)',
+        'Terraform',
+        'Docker',
+        'Kubernetes',
+        'Nginx',
+        'Web Speech API',
+        'Tailwind CSS',
+      ],
+      highlights: ['27 AWS Resources (Terraform)', 'K8s + Multi-Stage Docker', '3-Lang Voice NLP'],
+      codeUrl: 'https://github.com/yash-raka/vyapar-voice',
+      demoUrl: 'https://vyapar-voice-cloud.vercel.app/',
     },
     {
       id: 'agrismart',
