@@ -429,6 +429,12 @@ export const PORTFOLIO_DATA = {
       ],
       visuals: [
         {
+          title: 'Three Unified Portals — Landing',
+          role: 'Platform Overview',
+          src: 'assets/projects/vyaparvoice-landing-portal.png',
+          filename: 'vyaparvoice-landing-portal.png',
+        },
+        {
           title: 'Multilingual AI Voice Billing POS',
           role: 'Voice POS',
           src: 'assets/projects/vyaparvoice-voice-pos.png',
@@ -439,12 +445,6 @@ export const PORTFOLIO_DATA = {
           role: 'Admin Console',
           src: 'assets/projects/vyaparvoice-admin-dashboard.png',
           filename: 'vyaparvoice-admin-dashboard.png',
-        },
-        {
-          title: 'AWS S3 Media Bucket (ap-south-1)',
-          role: 'Cloud Storage',
-          src: 'assets/projects/vyaparvoice-aws-s3.png',
-          filename: 'vyaparvoice-aws-s3.png',
         },
         {
           title: 'AWS SQS Event Queue & DLQ',

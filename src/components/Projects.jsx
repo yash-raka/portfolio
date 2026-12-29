@@ -79,7 +79,7 @@ export default function Projects({ projects }) {
         </div>
 
         {/* Projects Grid */}
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="grid items-start gap-6 md:grid-cols-2">
           {filteredProjects.map((project) => {
             const heroVisual = project.visuals?.[0];
             return (
