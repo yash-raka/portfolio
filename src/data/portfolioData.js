@@ -146,25 +146,6 @@ export const PORTFOLIO_DATA = {
         meta: '3x AWS + Oracle Cloud · 2025–2026',
         description:
           'Earned AWS Solutions Architect Associate, AI Practitioner, Cloud Practitioner, and OCI Foundations credentials with verified digital badges.',
-        photoFit: 'contain',
-        photos: [
-          {
-            src: 'assets/badges/badge-aws-saa.png',
-            caption: 'AWS Certified Solutions Architect – Associate (SAA-C03)',
-          },
-          {
-            src: 'assets/badges/badge-aws-ai.png',
-            caption: 'AWS Certified AI Practitioner (Foundational)',
-          },
-          {
-            src: 'assets/badges/badge-aws-clf.png',
-            caption: 'AWS Certified Cloud Practitioner (CLF-C02)',
-          },
-          {
-            src: 'assets/badges/badge-oci-foundations.jpg',
-            caption: 'Oracle Cloud Infrastructure 2025 Foundations Associate',
-          },
-        ],
       },
     ],
   },
